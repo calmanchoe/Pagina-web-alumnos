@@ -2736,9 +2736,9 @@ const ALL_UNITS = [
  ]
 },{
  id:"m3", short:"R1", owner:"marcos", num:"Repaso", title:"Ejercicios de repaso · primer trimestre", icon:"🔁",
- desc:"Repaso de la gramática del primer trimestre: todos los tiempos verbales (presente, pasado, present perfect simple y continuous, past perfect, used to y futuro), verbos de estado, oraciones de relativo y gerundio o infinitivo. Con juegos de memory para aprenderse los tiempos.",
+ desc:"Repaso de la gramática del primer trimestre, casi todo tipo test: todos los tiempos verbales (presente, pasado, present perfect simple y continuous, past perfect, used to y futuro), verbos de estado, oraciones de relativo y gerundio o infinitivo. Con 10 partidas de memory para aprenderse 60 verbos irregulares y su traducción. Material para unas dos horas de clase.",
  gram:["Todos los tiempos verbales","Present perfect simple vs continuous","Past simple · continuous · perfect","Futuro: will · going to · present continuous","Relativos · gerundio e infinitivo"],
- lex:["🧠 Memory de tiempos verbales"],
+ lex:["🧠 Memory: 60 verbos irregulares"],
  theory:[
   {h:"El mapa de los tiempos verbales", dl:[
     ["Present simple","rutinas, hábitos y verdades · <code>I work · she works</code> · <i>every day, usually, always</i>"],
@@ -2746,10 +2746,10 @@ const ALL_UNITS = [
     ["Past simple","acción terminada con un cuándo · <code>worked · went</code> · <i>yesterday, last…, ago, in 2019</i>"],
     ["Past continuous","acción en curso en el pasado · <code>was/were + -ing</code> · <i>while, at 8 pm yesterday</i>"],
     ["Past perfect","algo pasó <b>antes</b> de otro pasado · <code>had + participio</code> · <i>by the time, before, already</i>"],
-    ["Used to","hábitos del pasado que ya no se hacen · <code>used to + verbo</code> · <i>I used to play the piano.</i>"],
+    ["Used to","hábitos del pasado que ya no se hacen · <code>used to + verbo</code> · negativa y pregunta: <code>didn't use to · Did you use to…?</code>"],
     ["Present perfect simple","resultado o experiencia, sin decir cuándo · <code>have/has + participio</code> · <i>ever, never, just, already, yet</i>"],
     ["Present perfect continuous","empezó en el pasado y sigue, o importa la duración · <code>have/has been + -ing</code> · <i>for, since, how long, all day</i>"],
-    ["Will","predicciones, decisiones del momento, promesas · <code>will + verbo</code> · <i>I think, probably, tomorrow</i>"],
+    ["Will","predicciones, decisiones del momento, promesas · <code>will + verbo</code> · <i>I think, probably, I'm sure</i>"],
     ["Be going to","planes ya decididos y predicciones con pruebas · <code>am/is/are going to + verbo</code> · <i>Look at those clouds!</i>"],
     ["Present continuous (futuro)","planes fijados con fecha y hora · <i>I'm meeting Ana at six tomorrow.</i>"]
   ]},
@@ -2758,13 +2758,77 @@ const ALL_UNITS = [
   {h:"Contar una historia: past simple, continuous y perfect", p:"<b>Past continuous</b> = el escenario, lo que estaba pasando. <b>Past simple</b> = lo que pasó, en orden. <b>Past perfect</b> = lo que había pasado <b>antes</b>.<br><i>I <b>was walking</b> home when it <b>started</b> to rain. I <b>had left</b> my umbrella at school.</i>"},
   {h:"Verbos de estado: sin -ing", p:"No suelen ir en continuous: <i>know, understand, believe, remember, like, love, hate, want, need, prefer, belong, own, seem, mean</i>.<br><i>I <b>know</b> the answer</i> (no <i>I'm knowing</i>) · <i>She <b>doesn't understand</b> this.</i>"},
   {h:"El futuro: ¿cuál uso?", dl:[
-    ["will","lo decides ahora · <i>I'm thirsty. I'll get some water.</i> · predicción u opinión: <i>I think it will rain.</i>"],
+    ["will","lo decides ahora · <i>I'm thirsty. I'll get some water.</i> · predicción u opinión: <i>I think it will rain.</i> · promesas: <i>I won't tell anyone.</i>"],
     ["be going to","ya lo habías decidido · <i>I'm going to study medicine.</i> · prueba delante: <i>Look! He's going to fall!</i>"],
     ["present continuous","plan cerrado con otra persona, fecha u hora · <i>We're flying to Rome on Friday.</i>"],
     ["present simple","horarios · <i>The train leaves at 7.15.</i>"]
   ]},
-  {h:"Repaso rápido: relativos y gerundio/infinitivo", p:"<b>who</b> personas · <b>which</b> cosas · <b>that</b> personas o cosas (solo sin comas) · <b>whose</b> posesión · <b>where</b> lugares · <b>when</b> momentos. Con comas (non-defining): nunca <i>that</i>.<br><b>-ing</b> después de <i>enjoy, avoid, mind, finish, suggest, keep, can't stand</i> y de cualquier preposición. <b>to + verbo</b> después de <i>want, decide, hope, agree, refuse, afford, manage, would like</i>."},
-  {h:"🧠 Cómo se juega al memory", p:"Todas las cartas están boca abajo. Da la vuelta a dos: si son pareja (por ejemplo, el nombre del tiempo y su ejemplo), se quedan descubiertas. Si no, se vuelven a tapar: <b>fíjate bien y recuerda dónde estaba cada una</b>. Solo cuenta como fallo equivocarte con una carta que <b>ya habías visto</b>, así que memorizar tiene premio."}
+  {h:"Repaso rápido: relativos y gerundio/infinitivo", p:"<b>who</b> personas · <b>which</b> cosas · <b>that</b> personas o cosas (solo sin comas) · <b>whose</b> posesión · <b>where</b> lugares · <b>when</b> momentos. Con comas (non-defining): nunca <i>that</i>.<br><b>-ing</b> después de <i>enjoy, avoid, mind, finish, suggest, keep, can't stand, regret</i> y de cualquier preposición (<i>look forward <b>to</b> seeing</i>). <b>to + verbo</b> después de <i>want, decide, hope, agree, refuse, afford, manage, would like</i>.<br>Cambian de significado: <i>remember/forget <b>-ing</b></i> (algo que ya pasó) · <i>remember/forget <b>to</b></i> (acordarse/olvidarse de hacerlo) · <i>stop <b>-ing</b></i> (dejar de) · <i>stop <b>to</b></i> (pararse para)."},
+  {h:"Verbos irregulares (nivel 1)", vocab:1, dl:[
+    ["be · was/were · been", "ser, estar"],
+    ["go · went · gone", "ir"],
+    ["have · had · had", "tener"],
+    ["see · saw · seen", "ver"],
+    ["come · came · come", "venir"],
+    ["eat · ate · eaten", "comer"],
+    ["drink · drank · drunk", "beber"],
+    ["sleep · slept · slept", "dormir"],
+    ["write · wrote · written", "escribir"],
+    ["read · read · read", "leer"],
+    ["speak · spoke · spoken", "hablar"],
+    ["buy · bought · bought", "comprar"],
+    ["take · took · taken", "coger, llevar"],
+    ["give · gave · given", "dar"],
+    ["find · found · found", "encontrar"],
+    ["lose · lost · lost", "perder"],
+    ["win · won · won", "ganar"],
+    ["leave · left · left", "irse, dejar"],
+    ["know · knew · known", "saber, conocer"],
+    ["think · thought · thought", "pensar"],
+    ["say · said · said", "decir"],
+    ["tell · told · told", "contar (algo a alguien)"],
+    ["hear · heard · heard", "oír"],
+    ["feel · felt · felt", "sentir"],
+    ["run · ran · run", "correr"],
+    ["swim · swam · swum", "nadar"],
+    ["sing · sang · sung", "cantar"],
+    ["drive · drove · driven", "conducir"],
+    ["fly · flew · flown", "volar"],
+    ["ride · rode · ridden", "montar (en bici, a caballo)"]
+  ]},
+  {h:"Verbos irregulares (nivel 2)", vocab:1, dl:[
+    ["begin · began · begun", "empezar"],
+    ["choose · chose · chosen", "elegir"],
+    ["forget · forgot · forgotten", "olvidar"],
+    ["break · broke · broken", "romper"],
+    ["fall · fell · fallen", "caer(se)"],
+    ["bring · brought · brought", "traer"],
+    ["teach · taught · taught", "enseñar"],
+    ["catch · caught · caught", "atrapar"],
+    ["fight · fought · fought", "pelear"],
+    ["build · built · built", "construir"],
+    ["send · sent · sent", "enviar"],
+    ["spend · spent · spent", "gastar, pasar (tiempo)"],
+    ["wear · wore · worn", "llevar puesto"],
+    ["steal · stole · stolen", "robar"],
+    ["hide · hid · hidden", "esconder"],
+    ["freeze · froze · frozen", "congelar"],
+    ["shake · shook · shaken", "agitar"],
+    ["bite · bit · bitten", "morder"],
+    ["grow · grew · grown", "crecer"],
+    ["throw · threw · thrown", "lanzar, tirar"],
+    ["draw · drew · drawn", "dibujar"],
+    ["blow · blew · blown", "soplar"],
+    ["show · showed · shown", "mostrar"],
+    ["hang · hung · hung", "colgar"],
+    ["lend · lent · lent", "prestar"],
+    ["mean · meant · meant", "significar"],
+    ["keep · kept · kept", "guardar, mantener"],
+    ["meet · met · met", "conocer a, quedar con"],
+    ["pay · paid · paid", "pagar"],
+    ["sell · sold · sold", "vender"]
+  ]},
+  {h:"🧠 Cómo se juega al memory", p:"Todas las cartas están boca abajo: en unas está el verbo con sus tres formas (<i>go · went · gone</i>) y en otras su traducción (<i>ir</i>). Da la vuelta a dos: si son pareja, se quedan descubiertas; si no, se vuelven a tapar. <b>Fíjate bien y recuerda dónde estaba cada una</b>: solo cuenta como fallo equivocarte con una carta que <b>ya habías visto</b>. Antes de jugar, repasa la lista de verbos de la chuleta."}
  ],
  exercises:[
   /* ------------------------------ NIVEL 1 ------------------------------ */
@@ -2776,9 +2840,13 @@ const ALL_UNITS = [
    {t:"choice", q:"Water ___ at 100 degrees.", opts:["boils","is boiling"], a:[0], why:"Verdad general → <b>present simple</b>."},
    {t:"choice", q:"That bag ___ to my sister.", opts:["belongs","is belonging"], a:[0], why:"<i>belong</i> es de estado → <b>present simple</b>."},
    {t:"choice", q:"Why ___ you ___ a coat? It's really hot!", opts:["are / wearing","do / wear"], a:[0], why:"Lo que lleva puesto ahora → <b>present continuous</b>."},
-   {t:"choice", q:"How often ___ you ___ your grandparents?", opts:["do / visit","are / visiting"], a:[0], why:"<i>How often</i> pregunta por la frecuencia → <b>present simple</b>."}
+   {t:"choice", q:"How often ___ you ___ your grandparents?", opts:["do / visit","are / visiting"], a:[0], why:"<i>How often</i> pregunta por la frecuencia → <b>present simple</b>."},
+   {t:"choice", q:"Shh! The baby ___.", opts:["'s sleeping","sleeps"], a:[0], why:"Está pasando ahora → <b>present continuous</b>."},
+   {t:"choice", q:"I ___ this song. It's my favourite!", opts:["love","'m loving"], a:[0], why:"<i>love</i> es de estado → <b>present simple</b>."},
+   {t:"choice", q:"We usually ___ to school, but today we ___ the bus.", opts:["walk / 're taking","'re walking / take","walk / take"], a:[0], why:"Hábito (<i>usually</i>) → <b>walk</b> · excepción de hoy → <b>'re taking</b>."},
+   {t:"choice", q:"She ___ coffee. She prefers tea.", opts:["doesn't drink","isn't drinking","don't drink"], a:[0], why:"Gusto general → <b>present simple</b> negativo: <i>doesn't drink</i>."}
   ]},
-  {n:2, lvl:1, no:2, title:"Past simple, continuous o perfect", instr:"Elige la forma correcta para contar lo que pasó.", items:[
+  {n:2, lvl:1, no:2, title:"Past simple, continuous, perfect y used to", instr:"Elige la forma correcta para contar lo que pasó.", items:[
    {t:"choice", q:"I ___ a shower when the phone rang.", opts:["was having","had","had had"], a:[0], why:"Acción en curso interrumpida → <b>past continuous</b>."},
    {t:"choice", q:"When we got to the cinema, the film ___ already ___.", opts:["had / started","was / starting","has / started"], a:[0], why:"Ocurrió <b>antes</b> de llegar → <b>past perfect</b>."},
    {t:"choice", q:"She ___ her keys, so she couldn't open the door.", opts:["had lost","was losing","has lost"], a:[0], why:"Lo perdió antes del momento del que hablamos → <b>had lost</b>."},
@@ -2786,17 +2854,25 @@ const ALL_UNITS = [
    {t:"choice", q:"While I ___, my brother was playing video games.", opts:["was studying","studied","had studied"], a:[0], why:"Dos acciones largas a la vez con <i>while</i> → <b>past continuous</b> las dos."},
    {t:"choice", q:"I ___ the piano when I was a child, but I stopped at 12.", opts:["used to play","was playing","have played"], a:[0], why:"Hábito del pasado que ya no se hace → <b>used to</b>."},
    {t:"choice", q:"He ___ never ___ a horse before that day.", opts:["had / ridden","was / riding","has / rode"], a:[0], why:"Experiencia anterior a un momento del pasado → <b>past perfect</b>."},
-   {t:"choice", q:"At 10 o'clock last night they ___ a series.", opts:["were watching","watched","had watched"], a:[0], why:"Hora concreta, acción en curso → <b>past continuous</b>."}
+   {t:"choice", q:"At 10 o'clock last night they ___ a series.", opts:["were watching","watched","had watched"], a:[0], why:"Hora concreta, acción en curso → <b>past continuous</b>."},
+   {t:"choice", q:"___ you use to have long hair?", opts:["Did","Were","Had"], a:[0], why:"Pregunta con <i>used to</i> → <b>Did you use to…?</b>"},
+   {t:"choice", q:"We didn't ___ go to the beach when I was little.", opts:["use to","used to","using to"], a:[0], why:"Después de <i>didn't</i> → <b>use to</b>, sin -d."},
+   {t:"choice", q:"The streets were wet because it ___ all night.", opts:["had rained","has rained","rains"], a:[0], why:"Llovió <b>antes</b> de ver las calles mojadas → <b>past perfect</b>."},
+   {t:"choice", q:"What ___ you doing when the alarm went off?", opts:["were","did","had"], a:[0], why:"Acción en curso → <b>What were you doing…?</b>"}
   ]},
-  {n:3, lvl:1, no:3, title:"Present perfect simple, continuous o past simple", instr:"Escribe el verbo entre paréntesis en la forma correcta.", items:[
-   {t:"fill", q:"I ___ for my phone for an hour and I still can't find it!", hint:"look", a:[["{have|'ve} been looking"]], why:"Duración que sigue ahora → <b>have been looking</b>."},
-   {t:"fill", q:"She ___ three books this month.", hint:"read", a:[["{has|'s} read"]], why:"Cantidad (<i>three books</i>) → <b>present perfect simple</b>."},
-   {t:"fill", q:"We ___ the match on TV yesterday.", hint:"watch", a:[["watched"]], why:"<i>yesterday</i> → <b>past simple</b>."},
-   {t:"fill", q:"How long ___ you ___ Lucía?", hint:"know", a:[["have"],["known"]], why:"<i>know</i> es de estado: <b>How long have you known…?</b>, nunca <i>been knowing</i>."},
-   {t:"fill", q:"Your eyes are red. ___ you ___ ?", hint:"cry", a:[["Have","have"],["been crying"]], why:"Se ve el efecto de una actividad reciente → <b>Have you been crying?</b>"},
-   {t:"fill", q:"They ___ in this house since 2015.", hint:"live", a:[["{have|'ve} lived","{have|'ve} been living"]], why:"<i>since</i> → present perfect. Con <i>live</i> valen el simple y el continuous."},
-   {t:"fill", q:"I ___ never ___ sushi.", hint:"try", a:[["have","'ve"],["tried"]], why:"Experiencia con <i>never</i> → <b>have never tried</b>."},
-   {t:"fill", q:"He ___ his homework yet.", hint:"not finish", a:[["{hasn't|has not} finished"]], why:"<i>yet</i> + resultado → <b>hasn't finished</b>."}
+  {n:3, lvl:1, no:3, title:"Present perfect simple, continuous o past simple", instr:"Elige la forma correcta. Fíjate en for, since, yet, ever y en si se dice cuándo.", items:[
+   {t:"choice", q:"I ___ for my phone for an hour and I still can't find it!", opts:["'ve been looking","looked","'m looking"], a:[0], why:"Duración que sigue hasta ahora → <b>have been looking</b>."},
+   {t:"choice", q:"She ___ three books this month.", opts:["'s read","'s been reading","is reading"], a:[0], why:"Cantidad (<i>three books</i>) → <b>present perfect simple</b>."},
+   {t:"choice", q:"We ___ the match on TV yesterday.", opts:["watched","'ve watched","'ve been watching"], a:[0], why:"<i>yesterday</i> → <b>past simple</b>."},
+   {t:"choice", q:"How long ___ Lucía?", opts:["have you known","have you been knowing","do you know"], a:[0], why:"<i>know</i> es de estado: <b>How long have you known…?</b>"},
+   {t:"choice", q:"Your eyes are red. ___?", opts:["Have you been crying","Did you cry","Have you cried"], a:[0], why:"Se ve el efecto de una actividad reciente → <b>Have you been crying?</b>"},
+   {t:"choice", q:"They ___ in this house since 2015.", opts:["have lived","live","are living"], a:[0], why:"<i>since</i> → <b>present perfect</b>."},
+   {t:"choice", q:"I ___ sushi. I'd love to try it!", opts:["'ve never eaten","haven't never eaten","never have eaten"], a:[0], why:"Experiencia → <b>have never eaten</b>. En inglés no hay doble negación."},
+   {t:"choice", q:"He ___ his homework yet.", opts:["hasn't finished","didn't finish","isn't finishing"], a:[0], why:"<i>yet</i> + resultado → <b>hasn't finished</b>."},
+   {t:"choice", q:"I'm exhausted. I ___ all afternoon.", opts:["'ve been running","'m running","run"], a:[0], why:"Explicas el cansancio por una actividad larga → <b>have been running</b>."},
+   {t:"choice", q:"___ you ever ___ to a concert?", opts:["Have / been","Did / go","Have / gone"], a:[0], why:"Experiencia → <b>Have you ever been…?</b> (<i>gone</i> = ido y todavía allí)."},
+   {t:"choice", q:"My cousin ___ in 2019.", opts:["got married","has got married","has been getting married"], a:[0], why:"<i>in 2019</i> → <b>past simple</b>."},
+   {t:"choice", q:"We ___ friends since primary school.", opts:["'ve been","are","were"], a:[0], why:"<i>since</i> → <b>have been</b>."}
   ]},
   {n:4, lvl:1, no:4, title:"El futuro: will, going to o present continuous", instr:"Elige la forma que encaja mejor.", items:[
    {t:"choice", q:"— It's cold in here. — I ___ close the window.", opts:["'ll","'m going to"], a:[0], why:"Decisión tomada en ese momento → <b>will</b>."},
@@ -2804,32 +2880,60 @@ const ALL_UNITS = [
    {t:"choice", q:"We ___ our cousins on Sunday. It's all arranged.", opts:["'re visiting","will visit"], a:[0], why:"Plan cerrado con fecha → <b>present continuous</b>."},
    {t:"choice", q:"I think robots ___ most jobs in the future.", opts:["will do","are doing"], a:[0], why:"Opinión con <i>I think</i> → <b>will</b>."},
    {t:"choice", q:"I've decided. I ___ learn to play the drums this year.", opts:["'m going to","'ll"], a:[0], why:"Plan ya decidido → <b>going to</b>."},
-   {t:"choice", q:"The bus ___ at 7.30 tomorrow morning.", opts:["leaves","is going to leave"], a:[0], why:"Horario → <b>present simple</b>."}
+   {t:"choice", q:"Don't worry, I ___ tell anyone. I promise.", opts:["won't","don't","'m not"], a:[0], why:"Promesa → <b>won't</b>."},
+   {t:"choice", q:"— I haven't got any money. — Don't worry, I ___ you some.", opts:["'ll lend","'m lending"], a:[0], why:"Ofrecimiento en el momento → <b>will</b>."},
+   {t:"choice", q:"Careful! You ___ drop those plates!", opts:["'re going to","are dropping"], a:[0], why:"Se ve venir → <b>going to</b>."},
+   {t:"choice", q:"What ___ you ___ this weekend? Any plans?", opts:["are / doing","do / do"], a:[0], why:"Preguntar por planes → <b>What are you doing…?</b>"},
+   {t:"choice", q:"I'm sure you ___ the exam. You've studied a lot.", opts:["'ll pass","'re passing"], a:[0], why:"Predicción con <i>I'm sure</i> → <b>will</b>."}
   ]},
-  {n:5, lvl:1, no:5, title:"Mezcla de tiempos: completa", instr:"Escribe el verbo entre paréntesis en el tiempo correcto.", items:[
-   {t:"fill", q:"Listen! Someone ___ the guitar next door.", hint:"play", a:[["{is|'s} playing"]], why:"<i>Listen!</i> → ahora → <b>is playing</b>."},
-   {t:"fill", q:"I ___ my leg when I was skiing.", hint:"break", a:[["broke"]], why:"Acción corta del pasado → <b>broke</b>."},
-   {t:"fill", q:"By the time Dad got home, we ___ dinner.", hint:"already / eat", a:[["had already eaten","'d already eaten"]], why:"<i>By the time</i> → <b>had already eaten</b>."},
-   {t:"fill", q:"My grandmother ___ us stories every night when we were little.", hint:"used to / tell", a:[["used to tell"]], why:"Hábito del pasado → <b>used to tell</b>."},
-   {t:"fill", q:"She ___ the violin since she was six.", hint:"play", a:[["{has|'s} been playing","{has|'s} played"]], why:"<i>since</i> + actividad que sigue → <b>has been playing</b> (también <i>has played</i>)."},
-   {t:"fill", q:"Don't worry, I ___ anybody your secret.", hint:"not tell", a:[["{won't|will not} tell"]], why:"Promesa → <b>won't tell</b>."},
-   {t:"fill", q:"___ you ever ___ to a concert?", hint:"be", a:[["Have","have"],["been"]], why:"Experiencia con <i>ever</i> → <b>Have you ever been…?</b>"},
-   {t:"fill", q:"Ana ___ to music while she was running.", hint:"listen", a:[["was listening"]], why:"Acción larga simultánea → <b>was listening</b>."}
+  {n:5, lvl:1, no:5, title:"Mezcla de tiempos", instr:"Elige el tiempo verbal correcto.", items:[
+   {t:"choice", q:"Listen! Someone ___ the guitar next door.", opts:["is playing","plays","played"], a:[0], why:"<i>Listen!</i> → ahora → <b>is playing</b>."},
+   {t:"choice", q:"I ___ my leg when I was skiing last winter.", opts:["broke","was breaking","have broken"], a:[0], why:"Acción corta del pasado → <b>broke</b>."},
+   {t:"choice", q:"By the time Dad got home, we ___ dinner.", opts:["had already eaten","already ate","have already eaten"], a:[0], why:"<i>By the time</i> → <b>had already eaten</b>."},
+   {t:"choice", q:"My grandmother ___ us stories every night when we were little.", opts:["used to tell","is telling","has told"], a:[0], why:"Hábito del pasado → <b>used to tell</b>."},
+   {t:"choice", q:"She ___ the violin since she was six.", opts:["has been playing","plays","is playing"], a:[0], why:"<i>since</i> + actividad que sigue → <b>has been playing</b>."},
+   {t:"choice", q:"Don't worry, I ___ anybody your secret.", opts:["won't tell","don't tell","didn't tell"], a:[0], why:"Promesa → <b>won't tell</b>."},
+   {t:"choice", q:"Ana ___ to music while she was running.", opts:["was listening","has listened","listens"], a:[0], why:"Acción larga simultánea → <b>was listening</b>."},
+   {t:"choice", q:"We ___ to Rome three times.", opts:["have been","have gone","are"], a:[0], why:"Experiencia → <b>have been</b> (fuimos y volvimos)."},
+   {t:"choice", q:"I can't go out. I ___ my homework yet.", opts:["haven't done","didn't do","don't do"], a:[0], why:"<i>yet</i> → <b>haven't done</b>."},
+   {t:"choice", q:"What time ___ the film start tonight?", opts:["does","is","has"], a:[0], why:"Horario → <b>present simple</b>: <i>What time does the film start?</i>"},
+   {t:"choice", q:"He ___ while he was cooking.", opts:["cut his finger","was cutting his finger","has cut his finger"], a:[0], why:"Acción corta que pasa durante otra larga → <b>past simple</b>."},
+   {t:"choice", q:"Next year my sister ___ to university. She's got a place!", opts:["is going","has gone","went"], a:[0], why:"Plan fijado → <b>is going</b>."}
   ]},
-  {n:6, lvl:1, no:6, nogloss:1, title:"Negativas y preguntas", instr:"Transforma la frase como se pide entre paréntesis.", items:[
-   {t:"write", q:"She has been working all day. (negativa)", a:["she {hasn't|has not} been working all day"], why:"<b>hasn't been working</b>."},
-   {t:"write", q:"They had finished the project. (interrogativa)", a:["had they finished the project"], why:"Se adelanta <b>had</b>."},
-   {t:"write", q:"He used to wear glasses. (negativa)", a:["he {didn't|did not} use to wear glasses"], why:"En negativa: <b>didn't use to</b> (sin -d)."},
-   {t:"write", q:"You are going to buy a new phone. (interrogativa)", a:["are you going to buy a new phone"], why:"Se adelanta <b>are</b>."},
-   {t:"write", q:"We were waiting for the bus. (interrogativa)", a:["were we waiting for the bus"], why:"Se adelanta <b>were</b>."},
-   {t:"write", q:"Marco plays in a band. (interrogativa)", a:["does marco play in a band"], why:"<b>Does</b> se lleva la -s: <i>play</i>."}
+  {n:6, lvl:1, no:6, nogloss:1, title:"Negativas y preguntas", instr:"Elige la frase correcta.", items:[
+   {t:"choice", q:"She has been working all day. → (negativa)", opts:["She hasn't been working all day.","She hasn't working all day.","She doesn't have been working all day."], a:[0], why:"<b>hasn't been + -ing</b>."},
+   {t:"choice", q:"They had finished. → (pregunta)", opts:["Had they finished?","Did they had finished?","Have they finished?"], a:[0], why:"Se adelanta <b>had</b>."},
+   {t:"choice", q:"He used to wear glasses. → (negativa)", opts:["He didn't use to wear glasses.","He didn't used to wear glasses.","He usedn't to wear glasses."], a:[0], why:"<b>didn't use to</b>, sin -d."},
+   {t:"choice", q:"You are going to buy a phone. → (pregunta)", opts:["Are you going to buy a phone?","Do you going to buy a phone?","Will you going to buy a phone?"], a:[0], why:"Se adelanta <b>are</b>."},
+   {t:"choice", q:"Marco plays in a band. → (pregunta)", opts:["Does Marco play in a band?","Does Marco plays in a band?","Do Marco play in a band?"], a:[0], why:"<b>Does</b> se lleva la -s: <i>play</i>."},
+   {t:"choice", q:"We saw the film. → (negativa)", opts:["We didn't see the film.","We didn't saw the film.","We don't saw the film."], a:[0], why:"Después de <b>didn't</b>, infinitivo: <i>see</i>."},
+   {t:"choice", q:"She will come. → (negativa)", opts:["She won't come.","She willn't come.","She doesn't will come."], a:[0], why:"<b>won't</b> = will not."},
+   {t:"choice", q:"They were waiting. → (pregunta)", opts:["Were they waiting?","Did they waiting?","Was they waiting?"], a:[0], why:"Se adelanta <b>were</b>."},
+   {t:"choice", q:"I've finished. → (negativa)", opts:["I haven't finished.","I don't have finished.","I haven't finish."], a:[0], why:"<b>haven't + participio</b>."},
+   {t:"choice", q:"where / you / go / yesterday? → (pregunta)", opts:["Where did you go yesterday?","Where did you went yesterday?","Where you went yesterday?"], a:[0], why:"<b>did</b> + infinitivo: <i>go</i>."}
   ]},
-  {n:7, lvl:1, no:7, title:"🧠 Memory de tiempos verbales", instr:"Da la vuelta a dos cartas y encuentra las parejas.", items:[
-   {t:"match", memory:1, q:"Empareja cada tiempo con su forma (verbo work).", pairs:[["Present simple","she works"],["Present continuous","she is working"],["Past simple","she worked"],["Past continuous","she was working"],["Present perfect","she has worked"],["Present perfect continuous","she has been working"]], why:"Present simple <b>works</b> · present continuous <b>is working</b> · past simple <b>worked</b> · past continuous <b>was working</b> · present perfect <b>has worked</b> · present perfect continuous <b>has been working</b>."},
-   {t:"match", memory:1, q:"Empareja cada pista con su tiempo verbal.", pairs:[["every Sunday","Present simple"],["right now","Present continuous"],["last summer","Past simple"],["already / yet","Present perfect"],["by the time I arrived","Past perfect"],["when I was little (ya no)","Used to"]], why:"<i>every Sunday</i> → present simple · <i>right now</i> → present continuous · <i>last summer</i> → past simple · <i>already/yet</i> → present perfect · <i>by the time…</i> → past perfect · hábito pasado → <i>used to</i>."},
-   {t:"match", memory:1, q:"Empareja cada verbo con su pasado y su participio.", pairs:[["go","went · gone"],["write","wrote · written"],["take","took · taken"],["begin","began · begun"],["bring","brought · brought"],["choose","chose · chosen"]], why:"go – went – gone · write – wrote – written · take – took – taken · begin – began – begun · bring – brought – brought · choose – chose – chosen."}
+  {n:7, lvl:1, no:7, nogloss:1, title:"🧠 Memory: verbos irregulares (1)", instr:"Da la vuelta a dos cartas y empareja cada verbo con su traducción.", items:[
+   {"t": "match", "memory": 1, "q": "Partida 1: empareja cada verbo con su traducción.", "pairs": [["be · was/were · been", "ser, estar"], ["go · went · gone", "ir"], ["have · had · had", "tener"], ["see · saw · seen", "ver"], ["come · came · come", "venir"], ["eat · ate · eaten", "comer"]], "why": "<b>be · was/were · been</b> = ser, estar<br><b>go · went · gone</b> = ir<br><b>have · had · had</b> = tener<br><b>see · saw · seen</b> = ver<br><b>come · came · come</b> = venir<br><b>eat · ate · eaten</b> = comer"},
+   {"t": "match", "memory": 1, "q": "Partida 2: empareja cada verbo con su traducción.", "pairs": [["drink · drank · drunk", "beber"], ["sleep · slept · slept", "dormir"], ["write · wrote · written", "escribir"], ["read · read · read", "leer"], ["speak · spoke · spoken", "hablar"], ["buy · bought · bought", "comprar"]], "why": "<b>drink · drank · drunk</b> = beber<br><b>sleep · slept · slept</b> = dormir<br><b>write · wrote · written</b> = escribir<br><b>read · read · read</b> = leer<br><b>speak · spoke · spoken</b> = hablar<br><b>buy · bought · bought</b> = comprar"},
+   {"t": "match", "memory": 1, "q": "Partida 3: empareja cada verbo con su traducción.", "pairs": [["take · took · taken", "coger, llevar"], ["give · gave · given", "dar"], ["find · found · found", "encontrar"], ["lose · lost · lost", "perder"], ["win · won · won", "ganar"], ["leave · left · left", "irse, dejar"]], "why": "<b>take · took · taken</b> = coger, llevar<br><b>give · gave · given</b> = dar<br><b>find · found · found</b> = encontrar<br><b>lose · lost · lost</b> = perder<br><b>win · won · won</b> = ganar<br><b>leave · left · left</b> = irse, dejar"},
+   {"t": "match", "memory": 1, "q": "Partida 4: empareja cada verbo con su traducción.", "pairs": [["know · knew · known", "saber, conocer"], ["think · thought · thought", "pensar"], ["say · said · said", "decir"], ["tell · told · told", "contar (algo a alguien)"], ["hear · heard · heard", "oír"], ["feel · felt · felt", "sentir"]], "why": "<b>know · knew · known</b> = saber, conocer<br><b>think · thought · thought</b> = pensar<br><b>say · said · said</b> = decir<br><b>tell · told · told</b> = contar (algo a alguien)<br><b>hear · heard · heard</b> = oír<br><b>feel · felt · felt</b> = sentir"},
+   {"t": "match", "memory": 1, "q": "Partida 5: empareja cada verbo con su traducción.", "pairs": [["run · ran · run", "correr"], ["swim · swam · swum", "nadar"], ["sing · sang · sung", "cantar"], ["drive · drove · driven", "conducir"], ["fly · flew · flown", "volar"], ["ride · rode · ridden", "montar (en bici, a caballo)"]], "why": "<b>run · ran · run</b> = correr<br><b>swim · swam · swum</b> = nadar<br><b>sing · sang · sung</b> = cantar<br><b>drive · drove · driven</b> = conducir<br><b>fly · flew · flown</b> = volar<br><b>ride · rode · ridden</b> = montar (en bici, a caballo)"}
   ]},
-  {n:8, lvl:1, no:8, title:"Repaso: relativos y gerundio/infinitivo", instr:"Elige la opción correcta.", items:[
+  {n:8, lvl:1, no:8, nogloss:1, title:"Verbos irregulares: elige la forma", instr:"Elige la forma correcta del verbo.", items:[
+   {t:"choice", q:"Yesterday I ___ a great film.", opts:["saw","seen","see"], a:[0], why:"Pasado de <i>see</i>: <b>saw</b>."},
+   {t:"choice", q:"Have you ever ___ snails?", opts:["eaten","ate","eat"], a:[0], why:"<i>have</i> + participio: <b>eaten</b>."},
+   {t:"choice", q:"We ___ to the beach last weekend.", opts:["went","gone","go"], a:[0], why:"Pasado de <i>go</i>: <b>went</b>."},
+   {t:"choice", q:"She has ___ three emails today.", opts:["written","wrote","write"], a:[0], why:"Participio de <i>write</i>: <b>written</b>."},
+   {t:"choice", q:"I ___ a new T-shirt yesterday.", opts:["bought","brought","buy"], a:[0], why:"Pasado de <i>buy</i>: <b>bought</b>. Ojo: <i>brought</i> es de <i>bring</i> (traer)."},
+   {t:"choice", q:"Our team has ___ the league!", opts:["won","win","winning"], a:[0], why:"Participio de <i>win</i>: <b>won</b>."},
+   {t:"choice", q:"He ___ me a secret yesterday.", opts:["told","tell","said"], a:[0], why:"Pasado de <i>tell</i>: <b>told</b>. Con persona detrás (<i>me</i>) se usa <i>tell</i>, no <i>say</i>."},
+   {t:"choice", q:"I've ___ my keys again!", opts:["lost","lose","losing"], a:[0], why:"Participio de <i>lose</i>: <b>lost</b>."},
+   {t:"choice", q:"They ___ a song at the party.", opts:["sang","sung","sing"], a:[0], why:"Pasado de <i>sing</i>: <b>sang</b> (participio <i>sung</i>)."},
+   {t:"choice", q:"Have you ever ___ in a plane?", opts:["flown","flew","fly"], a:[0], why:"Participio de <i>fly</i>: <b>flown</b>."},
+   {t:"choice", q:"I ___ you were ill.", opts:["thought","taught","though"], a:[0], why:"Pasado de <i>think</i>: <b>thought</b>. (<i>taught</i> es de <i>teach</i>.)"},
+   {t:"choice", q:"She has ___ her bike to school every day this week.", opts:["ridden","rode","ride"], a:[0], why:"Participio de <i>ride</i>: <b>ridden</b>."}
+  ]},
+  {n:9, lvl:1, no:9, title:"Repaso: relativos y gerundio/infinitivo", instr:"Elige la opción correcta.", items:[
    {t:"choice", q:"That's the girl ___ brother plays for Real Madrid.", opts:["whose","who","which"], a:[0], why:"Posesión → <b>whose</b>."},
    {t:"choice", q:"This is the park ___ we used to play.", opts:["where","which","who"], a:[0], why:"Lugar → <b>where</b>."},
    {t:"choice", q:"My phone, ___ I bought last year, is already broken.", opts:["which","that","who"], a:[0], why:"Entre comas (non-defining) → nunca <i>that</i>: <b>which</b>."},
@@ -2837,56 +2941,105 @@ const ALL_UNITS = [
    {t:"choice", q:"We can't afford ___ a new car.", opts:["to buy","buying"], a:[0], why:"<i>afford</i> + <b>to</b>."},
    {t:"choice", q:"She left without ___ goodbye.", opts:["saying","to say"], a:[0], why:"Después de preposición → <b>-ing</b>."},
    {t:"choice", q:"He refused ___ the truth.", opts:["to tell","telling"], a:[0], why:"<i>refuse</i> + <b>to</b>."},
-   {t:"choice", q:"The teacher ___ helped me most was Mr Ruiz.", opts:["who","which","whose"], a:[0], why:"Persona → <b>who</b> (o <i>that</i>)."}
+   {t:"choice", q:"The teacher ___ helped me most was Mr Ruiz.", opts:["who","which","whose"], a:[0], why:"Persona → <b>who</b> (o <i>that</i>)."},
+   {t:"choice", q:"I can't stand ___ in queues.", opts:["waiting","to wait"], a:[0], why:"<i>can't stand</i> + <b>-ing</b>."},
+   {t:"choice", q:"I'll never forget the day ___ we won the cup.", opts:["when","where","who"], a:[0], why:"Momento → <b>when</b>."},
+   {t:"choice", q:"We decided ___ a taxi.", opts:["to take","taking"], a:[0], why:"<i>decide</i> + <b>to</b>."},
+   {t:"choice", q:"The film ___ we saw last night was boring.", opts:["that","who","where"], a:[0], why:"Cosa, sin comas → <b>that</b> (o <i>which</i>)."}
   ]},
 
   /* ------------------------------ NIVEL 2 ------------------------------ */
-  {n:9, lvl:2, no:1, title:"Tiempos verbales: completa el texto", instr:"Completa el texto con los verbos entre paréntesis en el tiempo correcto.", items:[
+  {n:10, lvl:2, no:1, title:"Tiempos verbales: completa el texto", instr:"Completa el texto con los verbos entre paréntesis en el tiempo correcto.", items:[
    {t:"fill", q:"I ___ (play) the guitar for three years now. I ___ (start) when I was eleven, and since then I ___ (write) about ten songs.", a:[["{have|'ve} been playing","{have|'ve} played"],["started"],["{have|'ve} written"]], why:"Duración hasta ahora → <b>have been playing</b> · momento terminado → <b>started</b> · cantidad → <b>have written</b>."},
    {t:"fill", q:"Last Friday, while we ___ (rehearse), the lights ___ (go) out. Luckily, our drummer ___ (bring) a torch.", a:[["were rehearsing"],["went"],["had brought"]], why:"Escenario → <b>were rehearsing</b> · lo que pasó → <b>went</b> · lo que había pasado antes → <b>had brought</b>."},
    {t:"fill", q:"When I was younger, I ___ (use to / hate) singing in public, but now I ___ (love) it. Next month we ___ (play) at the school festival – it's all organised!", a:[["used to hate"],["love"],["{are|'re} playing","{are|'re} going to play"]], why:"Hábito pasado → <b>used to hate</b> · verbo de estado → <b>love</b> · plan cerrado → <b>are playing</b>."},
    {t:"fill", q:"I'm sure it ___ (be) a great night. I ___ (not / feel) nervous yet, but ask me again tomorrow!", a:[["will be","'ll be"],["{haven't|have not} felt","{am not|'m not} feeling"]], why:"Predicción → <b>will be</b> · <i>yet</i> → <b>haven't felt</b> (también <i>I'm not feeling</i>)."}
   ]},
-  {n:10, lvl:2, no:2, nogloss:1, title:"Corrige el error", instr:"Cada frase tiene un error de tiempo verbal. Escribe la frase corregida.", items:[
-   {t:"write", q:"I have seen that film last week.", a:["i saw that film last week"], why:"Con <i>last week</i> → <b>past simple</b>: <i>I saw</i>."},
-   {t:"write", q:"She is knowing the answer.", a:["she knows the answer"], why:"<i>know</i> es de estado → <b>knows</b>."},
-   {t:"write", q:"I've been knowing him since primary school.", a:["i{ have|'ve} known him since primary school"], why:"Verbo de estado → <b>have known</b>."},
-   {t:"write", q:"When I arrived, the train already left.", a:["when i arrived the train had already left"], why:"Pasó antes de llegar → <b>had already left</b>."},
-   {t:"write", q:"We are living here since 2018.", a:["we{ have|'ve} lived here since 2018","we{ have|'ve} been living here since 2018"], why:"<i>since</i> → <b>present perfect</b>: <i>have lived / have been living</i>."},
-   {t:"write", q:"Did you used to have long hair?", a:["did you use to have long hair"], why:"Con <i>did</i>: <b>use to</b>, sin -d."},
-   {t:"write", q:"I'm waiting here since ten o'clock.", a:["i{ have|'ve} been waiting here since ten o'clock","i{ have|'ve} been waiting here since 10 o'clock"], why:"<i>since</i> + actividad que sigue → <b>I've been waiting</b>."},
-   {t:"write", q:"I think it is raining tomorrow.", a:["i think it will rain tomorrow"], why:"Predicción con <i>I think</i> → <b>will rain</b>."}
+  {n:11, lvl:2, no:2, nogloss:1, title:"¿Qué frase es correcta?", instr:"Solo una de las tres frases es correcta. Elígela.", items:[
+   {t:"choice", q:"Elige la frase correcta.", opts:["I saw that film last week.","I have seen that film last week.","I had seen that film last week."], a:[0], why:"Con <i>last week</i> → <b>past simple</b>."},
+   {t:"choice", q:"Elige la frase correcta.", opts:["She knows the answer.","She is knowing the answer.","She has been knowing the answer."], a:[0], why:"<i>know</i> es de estado → <b>knows</b>."},
+   {t:"choice", q:"Elige la frase correcta.", opts:["I've known him since primary school.","I've been knowing him since primary school.","I know him since primary school."], a:[0], why:"<i>since</i> + verbo de estado → <b>have known</b>."},
+   {t:"choice", q:"Elige la frase correcta.", opts:["When I arrived, the train had already left.","When I arrived, the train already left.","When I had arrived, the train already left."], a:[0], why:"Lo que pasó antes → <b>had already left</b>."},
+   {t:"choice", q:"Elige la frase correcta.", opts:["We have lived here since 2018.","We are living here since 2018.","We live here since 2018."], a:[0], why:"<i>since</i> → <b>present perfect</b>."},
+   {t:"choice", q:"Elige la frase correcta.", opts:["Did you use to have long hair?","Did you used to have long hair?","Were you use to have long hair?"], a:[0], why:"Con <i>did</i> → <b>use to</b>."},
+   {t:"choice", q:"Elige la frase correcta.", opts:["I've been waiting here since ten o'clock.","I'm waiting here since ten o'clock.","I wait here since ten o'clock."], a:[0], why:"<i>since</i> + actividad que sigue → <b>have been waiting</b>."},
+   {t:"choice", q:"Elige la frase correcta.", opts:["I think it will rain tomorrow.","I think it is raining tomorrow.","I think it rains tomorrow."], a:[0], why:"Predicción con <i>I think</i> → <b>will</b>."},
+   {t:"choice", q:"Elige la frase correcta.", opts:["How long have you had your dog?","How long have you been having your dog?","How long do you have your dog?"], a:[0], why:"<i>have</i> (tener) es de estado → <b>have you had</b>."},
+   {t:"choice", q:"Elige la frase correcta.", opts:["While I was walking home, I saw an accident.","While I walked home, I was seeing an accident.","While I had walked home, I saw an accident."], a:[0], why:"Acción larga → <b>was walking</b> · acción corta → <b>saw</b>."}
   ]},
-  {n:11, lvl:2, no:3, nogloss:1, title:"Reescribe la frase", instr:"Reescribe la frase con la palabra entre paréntesis para que signifique lo mismo.", items:[
-   {t:"write", q:"I started learning English five years ago. (FOR)", a:["i{ have|'ve} been learning english for five years","i{ have|'ve} learned english for five years","i{ have|'ve} learnt english for five years"], why:"<b>I've been learning English for five years.</b>"},
-   {t:"write", q:"This is my first time in London. (NEVER)", a:["i{ have|'ve} never been to london before","i{ have|'ve} never been to london","i{ have|'ve} never been in london before","i{ have|'ve} never been in london"], why:"<b>I've never been to London before.</b>"},
-   {t:"write", q:"I don't play chess any more, but I did when I was a kid. (USED)", a:["i used to play chess when i was a kid","i used to play chess"], why:"<b>I used to play chess (when I was a kid).</b>"},
-   {t:"write", q:"First I finished my homework, then I went out. (HAD)", a:["i had finished my homework before i went out","after i had finished my homework i went out","when i had finished my homework i went out","i went out after i had finished my homework"], why:"<b>I went out after I had finished my homework.</b> Lo primero va en past perfect."},
-   {t:"write", q:"When did you buy that jacket? (HOW LONG)", a:["how long have you had that jacket"], why:"<b>How long have you had that jacket?</b> — <i>have</i> (tener) es de estado: no va en continuous."},
-   {t:"write", q:"Our plan is to travel to Italy next summer. (GOING)", a:["we{ are|'re} going to travel to italy next summer"], why:"Plan decidido → <b>We're going to travel to Italy next summer.</b>"}
+  {n:12, lvl:2, no:3, nogloss:1, title:"¿Qué frase significa lo mismo?", instr:"Elige la frase que significa lo mismo que la primera.", items:[
+   {t:"choice", q:"I started learning English five years ago.", opts:["I've been learning English for five years.","I learnt English for five years, but then I stopped.","I'm learning English since five years."], a:[0], why:"Empezó y sigue → <b>have been learning … for</b>."},
+   {t:"choice", q:"This is my first time in London.", opts:["I've never been to London before.","I've already been to London many times before.","I didn't go to London."], a:[0], why:"Primera vez = <b>never … before</b>."},
+   {t:"choice", q:"I don't play chess any more, but I did when I was a kid.", opts:["I used to play chess.","I'm used to playing chess.","I use to play chess."], a:[0], why:"Hábito del pasado → <b>used to play</b>."},
+   {t:"choice", q:"First I finished my homework, then I went out.", opts:["I went out after I had finished my homework.","I had gone out before I finished my homework.","I was going out when I finished my homework."], a:[0], why:"Lo primero → <b>past perfect</b>."},
+   {t:"choice", q:"When did you buy that jacket?", opts:["How long have you had that jacket?","How long did you have that jacket?","How long are you having that jacket?"], a:[0], why:"<b>How long have you had…?</b>"},
+   {t:"choice", q:"Our plan is to travel to Italy next summer.", opts:["We're going to travel to Italy next summer.","We travelled to Italy last summer and we loved it.","We might travel to Italy one day."], a:[0], why:"Plan decidido → <b>going to</b>."},
+   {t:"choice", q:"The last time I saw Pablo was in May.", opts:["I haven't seen Pablo since May.","I didn't see Pablo in May, but I saw him in June.","I haven't seen Pablo for May."], a:[0], why:"<b>since</b> + punto de inicio."},
+   {t:"choice", q:"It's the best book I've ever read.", opts:["I've never read a better book.","I've never read a worse book.","I read a better book before."], a:[0], why:"El mejor → <b>never … a better one</b>."}
   ]},
-  {n:12, lvl:2, no:4, nogloss:1, title:"Traduce al inglés", instr:"Traduce la frase al inglés. Piensa primero qué tiempo verbal necesitas.", items:[
-   {t:"write", tr:1, q:"Llevo dos horas estudiando.", a:["i{ have|'ve} been studying for two hours"], why:"«Llevo … -ando» → <b>present perfect continuous</b> + <i>for</i>."},
-   {t:"write", tr:1, q:"Cuando llegamos, la fiesta ya había terminado.", a:["when we arrived the party had already {finished|ended}","when we got there the party had already {finished|ended}"], why:"«había terminado» → <b>had already finished</b>."},
-   {t:"write", tr:1, q:"Estaba durmiendo cuando sonó el teléfono.", a:["i was sleeping when the phone rang"], why:"Acción larga → <b>was sleeping</b> · acción corta → <b>rang</b>."},
-   {t:"write", tr:1, q:"De pequeño solía jugar al fútbol todos los días.", a:["when i was {little|a child|a kid|young} i used to play football every day","i used to play football every day when i was {little|a child|a kid|young}"], why:"«solía» → <b>used to play</b>."},
-   {t:"write", tr:1, q:"¿Has terminado ya los deberes?", a:["have you finished your homework yet","have you already finished your homework"], why:"«ya» en preguntas → <b>yet</b> al final: <i>Have you finished your homework yet?</i>"},
-   {t:"write", tr:1, q:"Mañana voy a ver a mis abuelos.", a:["tomorrow i{ am|'m} going to see my grandparents","i{ am|'m} going to see my grandparents tomorrow","i{ am|'m} seeing my grandparents tomorrow","tomorrow i{ am|'m} seeing my grandparents","i{ am|'m} going to visit my grandparents tomorrow","tomorrow i{ am|'m} going to visit my grandparents"], why:"Plan → <b>I'm going to see</b> (o <i>I'm seeing</i>) <b>my grandparents tomorrow</b>."}
+  {n:13, lvl:2, no:4, nogloss:1, title:"Elige la traducción correcta", instr:"Elige la traducción correcta. Piensa primero qué tiempo verbal necesitas.", items:[
+   {t:"choice", q:"Llevo dos horas estudiando.", opts:["I've been studying for two hours.","I'm studying for two hours.","I studied two hours ago."], a:[0], why:"«Llevo … -ando» → <b>present perfect continuous</b> + <i>for</i>."},
+   {t:"choice", q:"Cuando llegamos, la fiesta ya había terminado.", opts:["When we arrived, the party had already finished.","When we arrived, the party already finished.","When we had arrived, the party has finished."], a:[0], why:"«había terminado» → <b>had already finished</b>."},
+   {t:"choice", q:"Estaba durmiendo cuando sonó el teléfono.", opts:["I was sleeping when the phone rang.","I slept when the phone was ringing.","I was sleeping when the phone was ring."], a:[0], why:"Acción larga → <b>was sleeping</b> · acción corta → <b>rang</b>."},
+   {t:"choice", q:"De pequeño solía jugar al fútbol.", opts:["When I was little, I used to play football.","When I was little, I use to play football.","When I was little, I was used to play football."], a:[0], why:"«solía» → <b>used to play</b>."},
+   {t:"choice", q:"¿Has terminado ya los deberes?", opts:["Have you finished your homework yet?","Did you finish yet your homework?","Have you finished yet your homework?"], a:[0], why:"«ya» en preguntas → <b>yet</b> al final."},
+   {t:"choice", q:"Mañana voy a ver a mis abuelos.", opts:["I'm going to see my grandparents tomorrow.","I go to see my grandparents tomorrow.","I'm going see my grandparents tomorrow."], a:[0], why:"Plan → <b>I'm going to see</b>."},
+   {t:"choice", q:"Nunca he estado en Roma.", opts:["I've never been to Rome.","I never was in Rome.","I haven't never been to Rome."], a:[0], why:"Experiencia → <b>have never been</b>. Sin doble negación."},
+   {t:"choice", q:"Ella vive aquí desde 2020.", opts:["She has lived here since 2020.","She lives here since 2020.","She is living here for 2020."], a:[0], why:"«desde» + sigue ahora → <b>has lived … since</b>."},
+   {t:"choice", q:"¿Qué estabas haciendo a las ocho?", opts:["What were you doing at eight?","What did you do at eight?","What have you been doing at eight?"], a:[0], why:"«estabas haciendo» → <b>past continuous</b>. (<i>What did you do?</i> = ¿qué hiciste?)"},
+   {t:"choice", q:"Creo que mañana lloverá.", opts:["I think it will rain tomorrow.","I think it rains tomorrow.","I think it's raining tomorrow."], a:[0], why:"Predicción → <b>will</b>."},
+   {t:"choice", q:"Acabo de ver a tu hermano.", opts:["I've just seen your brother.","I just have seen your brother.","I finish to see your brother."], a:[0], why:"«acabo de» → <b>have just + participio</b>."},
+   {t:"choice", q:"No sabía que habías vuelto.", opts:["I didn't know you had come back.","I didn't know you have came back.","I wasn't knowing you had come back."], a:[0], why:"<b>didn't know</b> (estado) + <b>had come back</b> (antes)."}
   ]},
-  {n:13, lvl:2, no:5, nogloss:1, title:"Repaso: relativos y gerundio/infinitivo (reto)", instr:"Elige la opción correcta. Ojo con los verbos que cambian de significado.", items:[
+  {n:14, lvl:2, no:5, nogloss:1, title:"Relativos y gerundio/infinitivo (reto)", instr:"Elige la opción correcta. Ojo con los verbos que cambian de significado.", items:[
    {t:"choice", q:"I remember ___ this place when I was little.", opts:["visiting","to visit"], a:[0], why:"<b>remember + -ing</b> = recordar algo que ya pasó."},
    {t:"choice", q:"Remember ___ the lights before you leave.", opts:["to turn off","turning off"], a:[0], why:"<b>remember + to</b> = acordarse de hacer algo."},
    {t:"choice", q:"We stopped ___ a photo of the sunset.", opts:["to take","taking"], a:[0], why:"<b>stop + to</b> = pararse <i>para</i> hacer algo."},
    {t:"choice", q:"Madrid, ___ I was born, is a great city.", opts:["where","that","which"], a:[0], why:"Lugar + entre comas → <b>where</b>."},
-   {t:"choice", q:"The book ___ you lent me was brilliant.", opts:["that","what","whose"], a:[0], why:"Cosa, sin comas → <b>that</b> (o <i>which</i>, o incluso nada: <i>the book you lent me</i>)."},
+   {t:"choice", q:"The book ___ you lent me was brilliant.", opts:["that","what","whose"], a:[0], why:"Cosa, sin comas → <b>that</b> (o <i>which</i>, o nada: <i>the book you lent me</i>)."},
    {t:"choice", q:"I'm looking forward to ___ you soon.", opts:["seeing","see"], a:[0], why:"<i>to</i> aquí es preposición → <b>-ing</b>."},
    {t:"choice", q:"She suggested ___ to the beach.", opts:["going","to go"], a:[0], why:"<i>suggest</i> + <b>-ing</b>."},
-   {t:"choice", q:"Did you manage ___ the tickets?", opts:["to get","getting"], a:[0], why:"<i>manage</i> + <b>to</b>."}
+   {t:"choice", q:"Did you manage ___ the tickets?", opts:["to get","getting"], a:[0], why:"<i>manage</i> + <b>to</b>."},
+   {t:"choice", q:"I regret ___ him the truth. Now he's angry with me.", opts:["telling","to tell"], a:[0], why:"<b>regret + -ing</b> = arrepentirse de algo que hiciste."},
+   {t:"choice", q:"My cousin, ___ dad is a pilot, travels a lot.", opts:["whose","who","that"], a:[0], why:"Posesión → <b>whose</b>."}
   ]},
-  {n:14, lvl:2, no:6, title:"🧠 Memory: el reto", instr:"Da la vuelta a dos cartas y encuentra las parejas.", items:[
-   {t:"match", memory:1, q:"Empareja cada frase en español con su traducción.", pairs:[["Llevo una hora esperando","I've been waiting for an hour"],["Ya había cenado","I had already had dinner"],["Solía vivir aquí","I used to live here"],["Estaba durmiendo","I was sleeping"],["Voy a estudiar Medicina","I'm going to study medicine"],["Nunca he estado en Roma","I've never been to Rome"]], why:"llevo … esperando → <b>have been waiting</b> · había cenado → <b>had had dinner</b> · solía → <b>used to</b> · estaba durmiendo → <b>was sleeping</b> · voy a → <b>going to</b> · nunca he estado → <b>have never been</b>."},
-   {t:"match", memory:1, q:"Une cada principio de frase con su final.", pairs:[["I've been waiting","for twenty minutes."],["When I arrived, the film","had already started."],["She was cooking","when the lights went out."],["Look at the clouds! It's","going to rain."],["We used to","live in Seville."],["I've known Ana","since primary school."]], why:"for → present perfect continuous · <i>had already started</i> → past perfect · was cooking + went out · <i>going to</i> con prueba · <i>used to</i> + verbo · <i>since</i> con verbo de estado → <i>have known</i>."},
-   {t:"match", memory:1, q:"Empareja cada pronombre relativo con su uso.", pairs:[["who","personas"],["which","cosas y animales"],["where","lugares"],["whose","posesión (cuyo)"],["when","momentos"],["that","personas o cosas, sin comas"]], why:"<b>who</b> personas · <b>which</b> cosas · <b>where</b> lugares · <b>whose</b> posesión · <b>when</b> momentos · <b>that</b> personas o cosas, solo en las defining."}
+  {n:15, lvl:2, no:6, nogloss:1, title:"🧠 Memory: verbos irregulares (2)", instr:"Da la vuelta a dos cartas y empareja cada verbo con su traducción.", items:[
+   {"t": "match", "memory": 1, "q": "Partida 6: empareja cada verbo con su traducción.", "pairs": [["begin · began · begun", "empezar"], ["choose · chose · chosen", "elegir"], ["forget · forgot · forgotten", "olvidar"], ["break · broke · broken", "romper"], ["fall · fell · fallen", "caer(se)"], ["bring · brought · brought", "traer"]], "why": "<b>begin · began · begun</b> = empezar<br><b>choose · chose · chosen</b> = elegir<br><b>forget · forgot · forgotten</b> = olvidar<br><b>break · broke · broken</b> = romper<br><b>fall · fell · fallen</b> = caer(se)<br><b>bring · brought · brought</b> = traer"},
+   {"t": "match", "memory": 1, "q": "Partida 7: empareja cada verbo con su traducción.", "pairs": [["teach · taught · taught", "enseñar"], ["catch · caught · caught", "atrapar"], ["fight · fought · fought", "pelear"], ["build · built · built", "construir"], ["send · sent · sent", "enviar"], ["spend · spent · spent", "gastar, pasar (tiempo)"]], "why": "<b>teach · taught · taught</b> = enseñar<br><b>catch · caught · caught</b> = atrapar<br><b>fight · fought · fought</b> = pelear<br><b>build · built · built</b> = construir<br><b>send · sent · sent</b> = enviar<br><b>spend · spent · spent</b> = gastar, pasar (tiempo)"},
+   {"t": "match", "memory": 1, "q": "Partida 8: empareja cada verbo con su traducción.", "pairs": [["wear · wore · worn", "llevar puesto"], ["steal · stole · stolen", "robar"], ["hide · hid · hidden", "esconder"], ["freeze · froze · frozen", "congelar"], ["shake · shook · shaken", "agitar"], ["bite · bit · bitten", "morder"]], "why": "<b>wear · wore · worn</b> = llevar puesto<br><b>steal · stole · stolen</b> = robar<br><b>hide · hid · hidden</b> = esconder<br><b>freeze · froze · frozen</b> = congelar<br><b>shake · shook · shaken</b> = agitar<br><b>bite · bit · bitten</b> = morder"},
+   {"t": "match", "memory": 1, "q": "Partida 9: empareja cada verbo con su traducción.", "pairs": [["grow · grew · grown", "crecer"], ["throw · threw · thrown", "lanzar, tirar"], ["draw · drew · drawn", "dibujar"], ["blow · blew · blown", "soplar"], ["show · showed · shown", "mostrar"], ["hang · hung · hung", "colgar"]], "why": "<b>grow · grew · grown</b> = crecer<br><b>throw · threw · thrown</b> = lanzar, tirar<br><b>draw · drew · drawn</b> = dibujar<br><b>blow · blew · blown</b> = soplar<br><b>show · showed · shown</b> = mostrar<br><b>hang · hung · hung</b> = colgar"},
+   {"t": "match", "memory": 1, "q": "Partida 10: empareja cada verbo con su traducción.", "pairs": [["lend · lent · lent", "prestar"], ["mean · meant · meant", "significar"], ["keep · kept · kept", "guardar, mantener"], ["meet · met · met", "conocer a, quedar con"], ["pay · paid · paid", "pagar"], ["sell · sold · sold", "vender"]], "why": "<b>lend · lent · lent</b> = prestar<br><b>mean · meant · meant</b> = significar<br><b>keep · kept · kept</b> = guardar, mantener<br><b>meet · met · met</b> = conocer a, quedar con<br><b>pay · paid · paid</b> = pagar<br><b>sell · sold · sold</b> = vender"}
+  ]},
+  {n:16, lvl:2, no:7, nogloss:1, title:"Verbos irregulares en contexto", instr:"Elige la forma correcta del verbo.", items:[
+   {t:"choice", q:"The window is ___. Who ___ it?", opts:["broken / broke","broke / broken","broken / broken"], a:[0], why:"Estado (participio) → <b>broken</b> · pasado → <b>broke</b>."},
+   {t:"choice", q:"Oh no! I've ___ my umbrella at home.", opts:["forgotten","forgot","forget"], a:[0], why:"Participio de <i>forget</i>: <b>forgotten</b>."},
+   {t:"choice", q:"She ___ the red dress for the party.", opts:["chose","chosen","choose"], a:[0], why:"Pasado de <i>choose</i>: <b>chose</b>."},
+   {t:"choice", q:"The concert had already ___ when we arrived.", opts:["begun","began","begin"], a:[0], why:"Participio de <i>begin</i>: <b>begun</b>."},
+   {t:"choice", q:"Our teacher has ___ us a lot this year.", opts:["taught","thought","teach"], a:[0], why:"Participio de <i>teach</i>: <b>taught</b>."},
+   {t:"choice", q:"Someone has ___ my bike!", opts:["stolen","stole","steal"], a:[0], why:"Participio de <i>steal</i>: <b>stolen</b>."},
+   {t:"choice", q:"The children ___ behind the sofa.", opts:["hid","hidden","hide"], a:[0], why:"Pasado de <i>hide</i>: <b>hid</b>."},
+   {t:"choice", q:"I ___ a lot of money on clothes last month.", opts:["spent","spend","spends"], a:[0], why:"Pasado de <i>spend</i>: <b>spent</b>."},
+   {t:"choice", q:"You've ___ so much! You're taller than me now.", opts:["grown","grew","grow"], a:[0], why:"Participio de <i>grow</i>: <b>grown</b>."},
+   {t:"choice", q:"He ___ the ball and broke the window.", opts:["threw","thrown","through"], a:[0], why:"Pasado de <i>throw</i>: <b>threw</b>. Ojo: <i>through</i> (a través de) suena igual pero no es un verbo."},
+   {t:"choice", q:"I ___ him my pen yesterday and he hasn't given it back.", opts:["lent","lend","borrowed"], a:[0], why:"Pasado de <i>lend</i> (prestar): <b>lent</b>. <i>borrow</i> es pedir prestado."},
+   {t:"choice", q:"We ___ at the station at five, as we had planned.", opts:["met","meet","known"], a:[0], why:"Pasado de <i>meet</i>: <b>met</b>."}
+  ]},
+  {n:17, lvl:2, no:8, title:"Examen final de repaso", instr:"Examen tipo test con todo lo del trimestre. ¡A por el 10!", items:[
+   {t:"choice", q:"I ___ English for six years.", opts:["'ve been studying","study","'m studying"], a:[0], why:"Empezó y sigue + <i>for</i> → <b>have been studying</b>."},
+   {t:"choice", q:"She was cooking when the lights ___ out.", opts:["went","were going","had gone"], a:[0], why:"Acción corta que interrumpe → <b>went</b>."},
+   {t:"choice", q:"In 2050 I think people ___ in flying cars.", opts:["will travel","travel","have travelled"], a:[0], why:"Predicción con <i>I think</i> → <b>will</b>."},
+   {t:"choice", q:"That's the shop ___ I bought my trainers.", opts:["where","which","who"], a:[0], why:"Lugar → <b>where</b>."},
+   {t:"choice", q:"They ___ in Paris since March.", opts:["'ve been","are","were"], a:[0], why:"<i>since</i> → <b>have been</b>."},
+   {t:"choice", q:"Have you ___ the new Spider-Man film?", opts:["seen","saw","see"], a:[0], why:"<i>have</i> + participio → <b>seen</b>."},
+   {t:"choice", q:"Try to avoid ___ too much sugar.", opts:["eating","to eat"], a:[0], why:"<i>avoid</i> + <b>-ing</b>."},
+   {t:"choice", q:"When I was a kid I ___ be afraid of the dark.", opts:["used to","was used to","use to"], a:[0], why:"Hábito pasado → <b>used to</b>."},
+   {t:"choice", q:"Look! The bus ___. Let's run!", opts:["'s coming","comes","will come"], a:[0], why:"Está pasando ahora → <b>is coming</b>."},
+   {t:"choice", q:"The film ___ when we got there, so we missed the beginning.", opts:["had started","has started","starts"], a:[0], why:"Antes de llegar → <b>had started</b>."},
+   {t:"choice", q:"He ___ his phone three times this year!", opts:["'s lost","loses","'s been losing"], a:[0], why:"Cantidad (<i>three times</i>) + periodo abierto → <b>has lost</b>."},
+   {t:"choice", q:"My cousin, ___ lives in London, is coming to visit.", opts:["who","that","which"], a:[0], why:"Persona + entre comas → <b>who</b> (nunca <i>that</i>)."},
+   {t:"choice", q:"I promise I ___ late again.", opts:["won't be","'m not","don't be"], a:[0], why:"Promesa → <b>won't</b>."},
+   {t:"choice", q:"What ___ you ___ when I called you?", opts:["were / doing","are / doing","have / done"], a:[0], why:"Acción en curso en el pasado → <b>were you doing</b>."},
+   {t:"choice", q:"We ___ each other for ten years.", opts:["'ve known","'ve been knowing","know"], a:[0], why:"<i>know</i> es de estado + <i>for</i> → <b>have known</b>."}
   ]}
  ]
 }
@@ -2959,7 +3112,7 @@ function save(){
 let cloudState="…", pushT=null, cloudErr="", retryT=null;
 function setCloud(st, err){
   cloudState=st;
-  cloudErr=st==="off"||st==="deny" ? [err&&(err.code||err.message)||"sin código", navigator.onLine?"online":"offline", "v41"].join(" · ") : "";
+  cloudErr=st==="off"||st==="deny" ? [err&&(err.code||err.message)||"sin código", navigator.onLine?"online":"offline", "v42"].join(" · ") : "";
   /* si falla, se reintenta solo cada 20 s (y al volver internet o la pestaña) */
   clearTimeout(retryT);
   if(st==="off") retryT=setTimeout(retryCloud, 20000);
